@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "lunaticscreateadditions:oiled_paper"
+  },
+  "result": {
+    "id": "lunaticscreateadditions:treated_paper"
+  }
+}

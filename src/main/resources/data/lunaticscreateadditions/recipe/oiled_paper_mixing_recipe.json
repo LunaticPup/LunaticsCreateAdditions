@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "fluid_tag": "c:plantoil",
+      "type": "fluid_tag",
+      "amount": 100
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "results": [
+    {
+      "id": "lunaticscreateadditions:oiled_paper",
+      "count": 1
+    }
+  ]
+}
